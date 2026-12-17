@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm RAngeles 👋</h1>
+<h1 align="center">Hi, I'm Ramon M. Angeles Jr. 👋</h1>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ramon-angeles-jr-a26820368/" target="_blank">
@@ -17,9 +17,9 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.demolab.com/?user=klumss&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=klumss&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=klumss&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=klumss&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
 </p>
